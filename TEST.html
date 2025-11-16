@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>おすすめミュージック（サムネイルリンク）</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        h1 {
+            color: #4a4a8f;
+            border-bottom: 3px solid #4a4a8f;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #6a6ad6;
+            margin-top: 30px;
+        }
+        .artist-section {
+            background-color: #ffffff;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        .music-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: flex-start;
+        }
+        .music-item {
+            /* PC: 3列表示 */
+            width: calc(33.333% - 14px); 
+            max-width: 200px; 
+            text-align: center;
+        }
+        .music-item a {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.2s;
+        }
+        .music-item a:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .music-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px 8px 0 0;
+            display: block;
+        }
+        .music-item p {
+            padding: 10px 5px;
+            margin: 0;
+            font-size: 0.9em;
+            background-color: #e0e0f8;
+            color: #333;
+            border-radius: 0 0 8px 8px;
+            min-height: 40px; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        /* モバイル対応（スマホ）: 2列表示に切り替え */
+        @media (max-width: 600px) {
+            .music-item {
+                width: calc(50% - 10px); 
+                /* max-width はそのまま維持しても良いが、flex-basisを優先 */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>おすすめミュージック</h1>
+
+    <div class="artist-section">
+        <h2>アーティスト名：AAA</h2>
+        <div class="music-list">
+            <div class="music-item">
+                <a href="https://www.youtube.com/watch?v=bZgZeHyYQWc&list=PLD09C7A09282819CE" target="_blank">
+                    <img src="https://img.youtube.com/vi/bZgZeHyYQWc/hqdefault.jpg" alt="AAA プレイリストのサムネイル">
+                    <p>だいたいこのミュージックビデオが全て (プレイリスト)</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="artist-section">
+        <h2>アーティスト名：HoneyWorks OFFICIAL</h2>
+        <div class="music-list">
+            
+            <div class="music-item">
+                <a href="https://youtu.be/lzyDD8bMDKs" target="_blank">
+                    <img src="https://img.youtube.com/vi/lzyDD8bMDKs/hqdefault.jpg" alt="ファンサ／mona(CV：夏川椎菜) のサムネイル">
+                    <p>ファンサ／mona(CV：夏川椎菜)</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/Zs1sHB6DNR4" target="_blank">
+                    <img src="https://img.youtube.com/vi/Zs1sHB6DNR4/hqdefault.jpg" alt="No.1／mona（CV：夏川椎菜） のサムネイル">
+                    <p>No.1／mona（CV：夏川椎菜）</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/v2HN4gd66nM" target="_blank">
+                    <img src="https://img.youtube.com/vi/v2HN4gd66nM/hqdefault.jpg" alt="ワタシノテンシ feat.成海聖奈（CV：雨宮天） のサムネイル">
+                    <p>ワタシノテンシ feat.成海聖奈（CV：雨宮天）</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/BfyH4ROtFm0" target="_blank">
+                    <img src="https://img.youtube.com/vi/BfyH4ROtFm0/hqdefault.jpg" alt="シス×ラブ feat. 成海聖奈×成海萌奈（CV：雨宮天・夏川椎菜） のサムネイル">
+                    <p>シス×ラブ feat. 成海聖奈×成海萌奈（CV：雨宮天・夏川椎菜）</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/rpIsjz-oLOQ" target="_blank">
+                    <img src="https://img.youtube.com/vi/rpIsjz-oLOQ/hqdefault.jpg" alt="ヒロイン育成計画 feat. 涼海ひより（CV：水瀬いのり） のサムネイル">
+                    <p>ヒロイン育成計画 feat. 涼海ひより（CV：水瀬いのり）</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/0JIcWnqCo98" target="_blank">
+                    <img src="https://img.youtube.com/vi/0JIcWnqCo98/hqdefault.jpg" alt="『僕が名前を呼ぶ日 feat.望月蒼太（CV：梶裕貴）』 のサムネイル">
+                    <p>『僕が名前を呼ぶ日 feat.望月蒼太（CV：梶裕貴）』</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/RST6ctNtoDw" target="_blank">
+                    <img src="https://img.youtube.com/vi/RST6ctNtoDw/hqdefault.jpg" alt="『日曜日の秘密 feat.濱中翠・成海聖奈（CV.：Gero・雨宮天）』 のサムネイル">
+                    <p>『日曜日の秘密 feat.濱中翠・成海聖奈（CV.：Gero・雨宮天）』</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/FqCw7gCTZQs" target="_blank">
+                    <img src="https://img.youtube.com/vi/FqCw7gCTZQs/hqdefault.jpg" alt="乙女どもよ。 のサムネイル">
+                    <p>乙女どもよ。</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/vAXds0PD1mc" target="_blank">
+                    <img src="https://img.youtube.com/vi/vAXds0PD1mc/hqdefault.jpg" alt="『ノンファンタジー』 のサムネイル">
+                    <p>『ノンファンタジー』</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/00DPgfp7j3Y" target="_blank">
+                    <img src="https://img.youtube.com/vi/00DPgfp7j3Y/hqdefault.jpg" alt="『ロメオ -N.Edit-／LIP×LIP(勇次郎・愛蔵／CV.内山昂輝・島﨑信長)』 のサムネイル">
+                    <p>『ロメオ -N.Edit-／LIP×LIP(...)』</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/W3L2gDiDwOc" target="_blank">
+                    <img src="https://img.youtube.com/vi/W3L2gDiDwOc/hqdefault.jpg" alt="ミスター･ダーリン のサムネイル">
+                    <p>ミスター･ダーリン</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/CWp2ZDMWn2g" target="_blank">
+                    <img src="https://img.youtube.com/vi/CWp2ZDMWn2g/hqdefault.jpg" alt="水曜日の約束-another story- feat. 成海聖奈（CV：雨宮天） のサムネイル">
+                    <p>水曜日の約束-another story- feat. 成海聖奈（CV：雨宮天）</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/s3Ki9qHNJr0" target="_blank">
+                    <img src="https://img.youtube.com/vi/s3Ki9qHNJr0/hqdefault.jpg" alt="カヌレ のサムネイル">
+                    <p>カヌレ</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/jePk5vWvyFk" target="_blank">
+                    <img src="https://img.youtube.com/vi/jePk5vWvyFk/hqdefault.jpg" alt="『東京ウインターセッション のサムネイル">
+                    <p>★『東京ウインターセッション feat. ...』</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/P_At3pIE5BU" target="_blank">
+                    <img src="https://img.youtube.com/vi/P_At3pIE5BU/hqdefault.jpg" alt="アイのシナリオ のサムネイル">
+                    <p>アイのシナリオ</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/S0uHhAVinVM" target="_blank">
+                    <img src="https://img.youtube.com/vi/S0uHhAVinVM/hqdefault.jpg" alt="『言葉のいらない約束』 のサムネイル">
+                    <p>★『言葉のいらない約束』</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/wM4laths4-Y" target="_blank">
+                    <img src="https://img.youtube.com/vi/wM4laths4-Y/hqdefault.jpg" alt="世界は恋に落ちている のサムネイル">
+                    <p>★世界は恋に落ちている</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/TrBxo1DKHiU" target="_blank">
+                    <img src="https://img.youtube.com/vi/TrBxo1DKHiU/hqdefault.jpg" alt="『必要不可欠 -N.Edit-』 のサムネイル">
+                    <p>『必要不可欠 -N.Edit-』</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/m7ddbml_vkY" target="_blank">
+                    <img src="https://img.youtube.com/vi/m7ddbml_vkY/hqdefault.jpg" alt="私、アイドル宣言 のサムネイル">
+                    <p>私、アイドル宣言</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/RF_Lc6gMuI0" target="_blank">
+                    <img src="https://img.youtube.com/vi/RF_Lc6gMuI0/hqdefault.jpg" alt="センパイ。 のサムネイル">
+                    <p>★センパイ。</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/_kZnvhKNY_E" target="_blank">
+                    <img src="https://img.youtube.com/vi/_kZnvhKNY_E/hqdefault.jpg" alt="ツインズ のサムネイル">
+                    <p>ツインズ</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/PE91nvpM5_U" target="_blank">
+                    <img src="https://img.youtube.com/vi/PE91nvpM5_U/hqdefault.jpg" alt="恋色に咲け のサムネイル">
+                    <p>★恋色に咲け</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/sXLzVwgmv_w" target="_blank">
+                    <img src="https://img.youtube.com/vi/sXLzVwgmv_w/hqdefault.jpg" alt="『東京サマーセッション のサムネイル">
+                    <p>★『東京サマーセッション feat. ...』</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/Nm0R9kIGjbs" target="_blank">
+                    <img src="https://img.youtube.com/vi/Nm0R9kIGjbs/hqdefault.jpg" alt="┗|∵|┓金曜日のおはよう のサムネイル">
+                    <p>★┗|∵|┓金曜日のおはよう</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/HXiKbUaAih8" target="_blank">
+                    <img src="https://img.youtube.com/vi/HXiKbUaAih8/hqdefault.jpg" alt="ツノルキモチ -M.edit-／CHiCO with HoneyWorks のサムネイル">
+                    <p>★ツノルキモチ -M.edit-／CHiCO with HoneyWorks</p>
+                </a>
+            </div>
+            <div class="music-item">
+                <a href="https://youtu.be/QymnTfHHC7c" target="_blank">
+                    <img src="https://img.youtube.com/vi/QymnTfHHC7c/hqdefault.jpg" alt="ヒミツ恋ゴコロ／CHiCO with HoneyWorks のサムネイル">
+                    <p>曲名：ヒミツ恋ゴコロ／CHiCO with HoneyWorks</p>
+                </a>
+            </div>
+            
+        </div>
+    </div>
+
+</body>
+</html>
